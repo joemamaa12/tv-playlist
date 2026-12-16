@@ -149,6 +149,19 @@ def build_guide(wanted):
                         if len(desc) > 300:
                             desc = desc[:297].rstrip() + "..."
                         out.write("<desc>%s</desc>" % html.escape(desc, quote=False))
+                    st = re.search(r"<sub-title[^>]*>(.*?)</sub-title>", text, re.S)
+                    if st and st.group(1).strip():
+                        out.write("<sub-title>%s</sub-title>" % html.escape(html.unescape(st.group(1)).strip(), quote=False))
+                    ep = re.search(r'<episode-num system="onscreen">(.*?)</episode-num>', text, re.S)
+                    if ep and ep.group(1).strip():
+                        out.write('<episode-num system="onscreen">%s</episode-num>' % html.escape(html.unescape(ep.group(1)).strip(), quote=False))
+                    ic = re.search(r'<icon src="([^"]+)"', text)
+                    if ic:
+                        art = html.unescape(ic.group(1))
+                        if "tmsimg.com/" in art:  # ask for a TV-sized picture, over https
+                            art = re.sub(r"^http://", "https://", art)
+                            art = re.sub(r"\?w=\d+&h=\d+$", "?w=480&h=270", art)
+                        out.write('<icon src="%s"/>' % html.escape(art, quote=True))
                     out.write("</programme>\n")
                     count += 1
         out.write("</tv>\n")
