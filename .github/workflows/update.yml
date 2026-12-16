@@ -20,5 +20,17 @@ jobs:
           git config user.name "playlist-bot"
           git config user.email "playlist-bot@users.noreply.github.com"
           git add us.m3u xfinity_seattle.m3u last_update.txt
-          git commit -m "Daily playlist update" || exit 0
+          git commit -m "Daily playlist update" || true
           git push
+      - name: Publish guide
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          test -f guide.xml.gz || exit 0
+          mkdir /tmp/guide && cp guide.xml.gz /tmp/guide/ && cd /tmp/guide
+          git init -q -b guide
+          git config user.name "playlist-bot"
+          git config user.email "playlist-bot@users.noreply.github.com"
+          git add guide.xml.gz
+          git commit -q -m "Daily guide update"
+          git push -f "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" guide
