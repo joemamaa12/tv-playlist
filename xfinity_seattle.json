@@ -1,0 +1,710 @@
+[
+{
+"number": 3,
+"name": "ION",
+"source_id": "IONTV.us@East",
+"guide_id": "ION.Television.HD.us2"
+},
+{
+"number": 4,
+"name": "ABC",
+"source_id": "ABC.us@East",
+"guide_id": "ABC.National.Feed.us2"
+},
+{
+"number": 5,
+"name": "NBC",
+"source_id": "NBC.us@West",
+"guide_id": "KING-DT.us_locals1"
+},
+{
+"number": 7,
+"name": "KIRO (CBS)",
+"source_id": "CBS.us@KIROTV",
+"guide_id": "KIRO-DT.us_locals1"
+},
+{
+"number": 8,
+"name": "Discovery",
+"source_id": "DiscoveryChannel.us@East",
+"guide_id": "Discovery.Channel.HD.us2"
+},
+{
+"number": 9,
+"name": "PBS",
+"source_id": "PBS.us@East",
+"guide_id": "PBS.Stream.us2"
+},
+{
+"number": 13,
+"name": "KCPQ (FOX)",
+"source_id": "Fox.us@KCPQ",
+"guide_id": "KCPQ-DT.us_locals1"
+},
+{
+"number": 14,
+"name": "TCT",
+"source_id": "TCT.us@SD",
+"guide_id": "TCT.us2"
+},
+{
+"number": 16,
+"name": "QVC",
+"source_id": "QVC.us@SD",
+"guide_id": "QVC.HD.us2"
+},
+{
+"number": 17,
+"name": "HSN",
+"source_id": "HSN.us@East",
+"guide_id": "HSN.Home.Shopping.Network.HD.us2"
+},
+{
+"number": 18,
+"name": "Daystar",
+"source_id": "DaystarTV.us@SD",
+"guide_id": "Daystar.Television.Network.HD.[CHARTER].us2"
+},
+{
+"number": 20,
+"name": "TBN",
+"source_id": "TBN.us@East",
+"guide_id": "Trinity.Broadcasting.Network.HD.us2"
+},
+{
+"number": 31,
+"name": "ESPN",
+"source_id": "ESPN.us@HD",
+"guide_id": "ESPN.HD.us2"
+},
+{
+"number": 32,
+"name": "ESPN2",
+"source_id": "ESPN2.us@HD",
+"guide_id": "ESPN2.HD.us2"
+},
+{
+"number": 33,
+"name": "FOX Sports 1",
+"source_id": "FoxSports1.us@HD",
+"guide_id": "FS1.HD.us2"
+},
+{
+"number": 35,
+"name": "Food Network",
+"source_id": "FoodNetwork.us@East",
+"guide_id": "Food.Network.HD.us2"
+},
+{
+"number": 37,
+"name": "History",
+"source_id": "History.us@East",
+"guide_id": "History.HD.us2"
+},
+{
+"number": 39,
+"name": "Freeform",
+"source_id": "Freeform.us@East",
+"guide_id": "Freeform.HD.us2"
+},
+{
+"number": 40,
+"name": "Nickelodeon",
+"source_id": "Nickelodeon.us@East",
+"guide_id": "Nickelodeon.HD.us2"
+},
+{
+"number": 42,
+"name": "Cartoon Network",
+"source_id": "CartoonNetwork.us@West",
+"guide_id": "Cartoon.Network.(Pacific).us2"
+},
+{
+"number": 43,
+"name": "Animal Planet",
+"source_id": "AnimalPlanet.us@East",
+"guide_id": "Animal.Planet.HD.us2"
+},
+{
+"number": 44,
+"name": "CNN",
+"source_id": "CNN.us@HD",
+"guide_id": "CNN.HD.us2"
+},
+{
+"number": 45,
+"name": "HLN",
+"source_id": "HLN.us@SD",
+"guide_id": "HLN.HD.us2"
+},
+{
+"number": 47,
+"name": "MSNBC (MS NOW)",
+"source_id": "MSNOW.us@SD",
+"guide_id": "MS.NOW.HD.us2"
+},
+{
+"number": 48,
+"name": "FOX News Channel",
+"source_id": "FoxNewsChannel.us@SD",
+"guide_id": "Fox.News.Channel.HD.us2"
+},
+{
+"number": 49,
+"name": "truTV",
+"source_id": "truTV.us@West",
+"guide_id": "truTV.HD.(Pacific).us2"
+},
+{
+"number": 50,
+"name": "Bloomberg TV",
+"source_id": "BloombergTV.us@US",
+"guide_id": "plex.tv.Bloomberg.TV.plex"
+},
+{
+"number": 51,
+"name": "Lifetime",
+"source_id": "Lifetime.us@East",
+"guide_id": "Lifetime.HD.us2"
+},
+{
+"number": 53,
+"name": "FX",
+"source_id": "FX.us@East",
+"guide_id": "FX.HD.us2"
+},
+{
+"number": 54,
+"name": "TNT",
+"source_id": "TNT.us@West",
+"guide_id": "TNT.HD.(Pacific).us2"
+},
+{
+"number": 55,
+"name": "TBS",
+"source_id": "TBS.us@West",
+"guide_id": "TBS.HD.(Pacific).us2"
+},
+{
+"number": 57,
+"name": "Paramount Network",
+"source_id": "ParamountNetwork.us@East",
+"guide_id": "Paramount.Network.HD.us2"
+},
+{
+"number": 58,
+"name": "USA Network",
+"source_id": "USANetwork.us@East",
+"guide_id": "USA.Network.HD.us2"
+},
+{
+"number": 59,
+"name": "Syfy",
+"source_id": "SYFY.us@East",
+"guide_id": "Syfy.HD.us2"
+},
+{
+"number": 60,
+"name": "Comedy Central",
+"source_id": "ComedyCentral.us@East",
+"guide_id": "Comedy.Central.HD.us2"
+},
+{
+"number": 61,
+"name": "CMT",
+"source_id": "CMT.us@East",
+"guide_id": "CMT.HD.us2"
+},
+{
+"number": 62,
+"name": "VH1",
+"source_id": "VH1.us@East",
+"guide_id": "VH1.HD.us2"
+},
+{
+"number": 63,
+"name": "MTV",
+"source_id": "MTV.us@East",
+"guide_id": "MTV.-.Music.Television.HD.us2"
+},
+{
+"number": 65,
+"name": "E!",
+"source_id": "E.us@East",
+"guide_id": "E!.Entertainment.Television.HD.us2"
+},
+{
+"number": 66,
+"name": "Bravo",
+"source_id": "Bravo.us@East",
+"guide_id": "Bravo.HD.us2"
+},
+{
+"number": 68,
+"name": "HGTV",
+"source_id": "HGTV.us@East",
+"guide_id": ""
+},
+{
+"number": 69,
+"name": "Jewelry TV",
+"source_id": "JewelryTV.us@SD",
+"guide_id": "Jewelry.Television.us2"
+},
+{
+"number": 70,
+"name": "Golf Channel",
+"source_id": "GolfChannel.us@SD",
+"guide_id": "Golf.Channel.HD.us2"
+},
+{
+"number": 72,
+"name": "Univision",
+"source_id": "Univision.us@West",
+"guide_id": "Univision.Network.(Pacific).us2"
+},
+{
+"number": 78,
+"name": "The Weather Channel",
+"source_id": "TheWeatherChannel.us@SD",
+"guide_id": "The.Weather.Channel.HD.us2"
+},
+{
+"number": 97,
+"name": "HSN2",
+"source_id": "HSN2.us@SD",
+"guide_id": "HSN2.us2"
+},
+{
+"number": 120,
+"name": "Nick Jr.",
+"source_id": "NickJr.us@East",
+"guide_id": "Nick.Jr.HD.us2"
+},
+{
+"number": 122,
+"name": "Disney XD",
+"source_id": "DisneyXD.us@East",
+"guide_id": "Disney.XD.HD.us2"
+},
+{
+"number": 123,
+"name": "Disney Junior",
+"source_id": "DisneyJunior.us@East",
+"guide_id": "Disney.Junior.HD.us2"
+},
+{
+"number": 124,
+"name": "BabyFirst",
+"source_id": "BabyFirst.us@US",
+"guide_id": "BabyFirst.TV.us2"
+},
+{
+"number": 126,
+"name": "Nicktoons",
+"source_id": "Nicktoons.us@East",
+"guide_id": "Nicktoons.us2"
+},
+{
+"number": 130,
+"name": "FOX Business Network",
+"source_id": "FoxBusinessNetwork.us@SD",
+"guide_id": "Fox.Business.HD.us2"
+},
+{
+"number": 201,
+"name": "Destination America",
+"source_id": "DestinationAmerica.us@SD",
+"guide_id": "Destination.America.HD.us2"
+},
+{
+"number": 204,
+"name": "Cooking Channel",
+"source_id": "CookingChannel.us@SD",
+"guide_id": "Cooking.Channel.HD.us2"
+},
+{
+"number": 205,
+"name": "ReelzChannel",
+"source_id": "Reelz.us@SD",
+"guide_id": "ReelzChannel.HD.us2"
+},
+{
+"number": 215,
+"name": "TeenNick",
+"source_id": "TeenNick.us@East",
+"guide_id": "Teen.Nick.us2"
+},
+{
+"number": 220,
+"name": "OWN",
+"source_id": "OWN.us@East",
+"guide_id": "Oprah.Winfrey.Network.HD.us2"
+},
+{
+"number": 230,
+"name": "INSP",
+"source_id": "INSP.us@SD",
+"guide_id": "INSP.HD.us2"
+},
+{
+"number": 232,
+"name": "BYUtv",
+"source_id": "BYUTV.us@SD",
+"guide_id": "BYU-TV.us2"
+},
+{
+"number": 233,
+"name": "EWTN",
+"source_id": "EWTN.us@English",
+"guide_id": "EWTN.-.Eternal.Word.Television.Network.HD.us2"
+},
+{
+"number": 271,
+"name": "Investigation Discovery",
+"source_id": "InvestigationDiscovery.us@East",
+"guide_id": "Investigation.Discovery.HD.us2"
+},
+{
+"number": 273,
+"name": "National Geographic",
+"source_id": "NationalGeographic.us@East",
+"guide_id": "National.Geographic.HD.us2"
+},
+{
+"number": 274,
+"name": "American Heroes Channel",
+"source_id": "AmericanHeroesChannel.us@SD",
+"guide_id": "American.Heroes.Channel.HD.us2"
+},
+{
+"number": 275,
+"name": "fyi",
+"source_id": "FYI.us@East",
+"guide_id": "FYI.Channel.HD.us2"
+},
+{
+"number": 276,
+"name": "VICE",
+"source_id": "VICETV.us@SD",
+"guide_id": "Vice.us2"
+},
+{
+"number": 327,
+"name": "Charge!",
+"source_id": "Charge.us@SD",
+"guide_id": "CHARGE!.us2"
+},
+{
+"number": 328,
+"name": "Comet",
+"source_id": "Comet.us@SD",
+"guide_id": "Comet.us2"
+},
+{
+"number": 331,
+"name": "True Crime Network",
+"source_id": "TrueCrimeNetwork.us@SD",
+"guide_id": ""
+},
+{
+"number": 336,
+"name": "Create",
+"source_id": "Create.us@SD",
+"guide_id": "Create.us2"
+},
+{
+"number": 337,
+"name": "PBS Kids",
+"source_id": "PBSKids.us@SD",
+"guide_id": "PBS.KIDS.HD.us2"
+},
+{
+"number": 338,
+"name": "World",
+"source_id": "WorldChannel.us@SD",
+"guide_id": "WORLD.Channel.us2"
+},
+{
+"number": 343,
+"name": "Movies!",
+"source_id": "Movies.us@SD",
+"guide_id": "Movies!.us2"
+},
+{
+"number": 344,
+"name": "Story Television",
+"source_id": "StoryTelevision.us@WCIUTV",
+"guide_id": "Story.us2"
+},
+{
+"number": 358,
+"name": "ION Mystery",
+"source_id": "IONMystery.us@SD",
+"guide_id": "ION.Mystery.us2"
+},
+{
+"number": 359,
+"name": "FOX Weather",
+"source_id": "FoxWeather.us@SD",
+"guide_id": "plex.tv.FOX.Weather.plex"
+},
+{
+"number": 400,
+"name": "ESPNU",
+"source_id": "ESPNU.us@HD",
+"guide_id": "ESPNU.HD.us2"
+},
+{
+"number": 401,
+"name": "FXX",
+"source_id": "FXX.us@East",
+"guide_id": "FXX.HD.us2"
+},
+{
+"number": 404,
+"name": "BTN",
+"source_id": "BigTenNetwork.us@SD",
+"guide_id": "Big.Ten.Network.HD.us2"
+},
+{
+"number": 405,
+"name": "SEC Network",
+"source_id": "SECNetwork.us@SD",
+"guide_id": "SEC.Network.HD.us2"
+},
+{
+"number": 406,
+"name": "Outdoor Channel",
+"source_id": "OutdoorChannel.us@HD",
+"guide_id": "Outdoor.Channel.HD.us2"
+},
+{
+"number": 407,
+"name": "MLB Network",
+"source_id": "MLB.us@SD",
+"guide_id": "MLB.Network.HD.us2"
+},
+{
+"number": 411,
+"name": "Tennis Channel",
+"source_id": "TennisChannel.us@SD",
+"guide_id": "Tennis.Channel.HD.us2"
+},
+{
+"number": 413,
+"name": "FOX Sports 2",
+"source_id": "FoxSports2.us@HD",
+"guide_id": "FS2.HD.us2"
+},
+{
+"number": 416,
+"name": "NBA TV",
+"source_id": "NBATV.us@SD",
+"guide_id": "NBA.TV.HD.us2"
+},
+{
+"number": 419,
+"name": "NHL Network",
+"source_id": "NHLNetwork.us@SD",
+"guide_id": "NHL.Network.HD.us2"
+},
+{
+"number": 486,
+"name": "The Impact Network",
+"source_id": "ImpactNetwork.us@SD",
+"guide_id": "Impact.Network.us2"
+},
+{
+"number": 500,
+"name": "Hallmark Mystery",
+"source_id": "HallmarkMystery.us@East",
+"guide_id": "Hallmark.Mystery.HD.us2"
+},
+{
+"number": 501,
+"name": "TCM",
+"source_id": "TCM.us@East",
+"guide_id": "Turner.Classic.Movies.HD.us2"
+},
+{
+"number": 502,
+"name": "WE tv",
+"source_id": "WeTV.us@East",
+"guide_id": "WE.tv.HD.us2"
+},
+{
+"number": 503,
+"name": "IFC",
+"source_id": "IFC.us@East",
+"guide_id": "IFC.HD.us2"
+},
+{
+"number": 504,
+"name": "LMN",
+"source_id": "LifetimeMovies.us@East",
+"guide_id": "LMN.HD.us2"
+},
+{
+"number": 532,
+"name": "STARZ West",
+"source_id": "Starz.us@West",
+"guide_id": "Starz.(Pacific).us2"
+},
+{
+"number": 550,
+"name": "HBO East",
+"source_id": "HBO.us@East",
+"guide_id": "HBO.East.us2"
+},
+{
+"number": 561,
+"name": "CINEMAX West",
+"source_id": "Cinemax.us@West",
+"guide_id": "Cinemax.(Pacific).us2"
+},
+{
+"number": 602,
+"name": "FOX Deportes",
+"source_id": "FoxDeportes.us@SD",
+"guide_id": "Fox.Deportes.HD.us2"
+},
+{
+"number": 604,
+"name": "Cinelatino",
+"source_id": "CineLatino.mx@SD",
+"guide_id": "Cine.Latino.US.us2"
+},
+{
+"number": 608,
+"name": "CNN en Espanol",
+"source_id": "CNNenEspanol.us@SD",
+"guide_id": "CNN.En.Español.us2"
+},
+{
+"number": 609,
+"name": "ESPN Deportes",
+"source_id": "ESPNDeportes.us@HD",
+"guide_id": "ESPN.Deportes.HD.us2"
+},
+{
+"number": 650,
+"name": "QVC2",
+"source_id": "QVC2.us@SD",
+"guide_id": "QVC2.us2"
+},
+{
+"number": 685,
+"name": "MTV Live",
+"source_id": "MTVLive.us@SD",
+"guide_id": "MTVLIVE.us2"
+},
+{
+"number": 719,
+"name": "QVC3",
+"source_id": "QVC3.us@SD",
+"guide_id": "QVC3.us2"
+},
+{
+"number": 722,
+"name": "TUDN",
+"source_id": "TUDN.us@SD",
+"guide_id": "TUDN.us2"
+},
+{
+"number": 727,
+"name": "Galavision",
+"source_id": "Galavision.us@West",
+"guide_id": "Galavision.Cable.Network.HD.(Pacific).us2"
+},
+{
+"number": 729,
+"name": "UniMas",
+"source_id": "UniMas.us@Mountain",
+"guide_id": ""
+},
+{
+"number": 747,
+"name": "TVE Internacional",
+"source_id": "TVEInternacionalAmerica.es@SD",
+"guide_id": "TVE.us2"
+},
+{
+"number": 772,
+"name": "EWTN en Espanol",
+"source_id": "EWTN.us@Spanish",
+"guide_id": "EWTN.Español.us2"
+},
+{
+"number": 788,
+"name": "BabyFirst Americas - Spanish",
+"source_id": "BabyFirst.us@Spanish",
+"guide_id": ""
+},
+{
+"number": 790,
+"name": "ESNE TV",
+"source_id": "ESNETV.us@SD",
+"guide_id": ""
+},
+{
+"number": 1115,
+"name": "Newsmax TV",
+"source_id": "NewsmaxTV.us@SD",
+"guide_id": "Newsmax.TV.HD.us2"
+},
+{
+"number": 1414,
+"name": "fuse",
+"source_id": "Fuse.us@East",
+"guide_id": "Fuse.HD.us2"
+},
+{
+"number": 1437,
+"name": "Comedy.TV",
+"source_id": "ComedyTV.us@SD",
+"guide_id": "Comedy.TV.HD.us2"
+},
+{
+"number": 1446,
+"name": "Justice Central TV",
+"source_id": "JusticeCentralTV.us@SD",
+"guide_id": "Justice.Central.HD.us2"
+},
+{
+"number": 1483,
+"name": "Recipe TV",
+"source_id": "RecipeTV.us@SD",
+"guide_id": "Recipe.TV.HD.us2"
+},
+{
+"number": 1613,
+"name": "AXS TV",
+"source_id": "AXSTV.us@SD",
+"guide_id": "AXS.TV.us2"
+},
+{
+"number": 1636,
+"name": "TheGrio",
+"source_id": "TheGrioTV.us@SD",
+"guide_id": "The.Grio.HD.us2"
+},
+{
+"number": 1637,
+"name": "Revolt",
+"source_id": "Revolt.us@SD",
+"guide_id": "Revolt.HD.us2"
+},
+{
+"number": 1684,
+"name": "Jewish Broadcasting Service",
+"source_id": "JBS.us@SD",
+"guide_id": "JBS.us2"
+},
+{
+"number": 3281,
+"name": "Mediaset Italia",
+"source_id": "MediasetItalia.it@USA",
+"guide_id": "Mediaset.Italia.us2"
+}
+]

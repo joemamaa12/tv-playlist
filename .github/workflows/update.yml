@@ -1,0 +1,24 @@
+name: Update playlists
+on:
+  schedule:
+    - cron: "17 11 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python build.py
+      - name: Commit
+        run: |
+          date -u +"%Y-%m-%d %H:%M UTC" > last_update.txt
+          git config user.name "playlist-bot"
+          git config user.email "playlist-bot@users.noreply.github.com"
+          git add us.m3u xfinity_seattle.m3u last_update.txt
+          git commit -m "Daily playlist update" || exit 0
+          git push
