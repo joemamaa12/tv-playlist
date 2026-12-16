@@ -16,6 +16,46 @@ EPG_SOURCES = [
 HEADER = '#EXTM3U x-tvg-url="%s" url-tvg="%s"' % (EPG, EPG)
 
 
+SECTIONS = ["Local TV", "News", "Sports", "Movies", "Entertainment", "Kids", "Lifestyle & Docs", "Faith"]
+SECTION_OF = [  # first match wins
+    ("Sports", {"Sports"}),
+    ("News", {"News", "Weather", "Business"}),
+    ("Kids", {"Kids", "Animation"}),
+    ("Faith", {"Religious"}),
+    ("Movies", {"Movies", "Classic"}),
+    ("Lifestyle & Docs", {"Documentary", "Education", "Science", "Culture", "Lifestyle", "Cooking",
+                          "Travel", "Shop", "Auto", "Outdoor"}),
+]
+
+
+def section(extinf, guide_id):
+    """Folds iptv-org's many categories into a handful of sections."""
+    if guide_id.endswith(".us_locals1"):
+        return "Local TV"
+    m = re.search(r'group-title="([^"]*)"', extinf)
+    cats = set(m.group(1).split(";")) if m else set()
+    for name, members in SECTION_OF:
+        if cats & members:
+            return name
+    return "Entertainment"
+
+
+def clean_name(name):
+    name = re.sub(r"\s*(\((?:\d{3,4}[pi]|United States)\)|\[[^\]]*\])", "", name)
+    return re.sub(r"\s+", " ", name).strip()
+
+
+def restyle(extinf, guide_id, name=None):
+    """Returns (section, display name, rewritten EXTINF line)."""
+    head, _, old = extinf.rpartition('",')
+    sec = section(extinf, guide_id)
+    name = name or clean_name(old)
+    head = re.sub(r'group-title="[^"]*', 'group-title="' + sec, head + '"')
+    if 'group-title="' not in head:
+        head += ' group-title="%s"' % sec
+    return sec, name, head + "," + name
+
+
 def fetch():
     req = urllib.request.Request(SOURCE, headers={"User-Agent": "Mozilla/5.0"})
     with urllib.request.urlopen(req, timeout=60) as r:
@@ -128,14 +168,18 @@ def main():
         sys.exit("source list looks broken (%d channels) - keeping the old files" % len(src))
 
     mapping = json.load(open("mapping.json", encoding="utf-8"))
-    out = [HEADER]
-    kept = 0
+    rows = []
     for tid, b in src.items():
         if tid not in mapping:
             continue
-        out.append(b[0].replace('tvg-id="%s"' % tid, 'tvg-id="%s"' % mapping[tid], 1))
-        out.extend(b[1:])
-        kept += 1
+        ext = b[0].replace('tvg-id="%s"' % tid, 'tvg-id="%s"' % mapping[tid], 1)
+        sec, name, ext = restyle(ext, mapping[tid])
+        rows.append((SECTIONS.index(sec), name.lower(), [ext] + b[1:]))
+    rows.sort(key=lambda r: r[:2])
+    out = [HEADER]
+    for _, _, lines in rows:
+        out.extend(lines)
+    kept = len(rows)
     open("us.m3u", "w", encoding="utf-8").write("\n".join(out) + "\n")
 
     out = [HEADER]
@@ -151,7 +195,7 @@ def main():
         out.append('#EXTINF:-1 tvg-chno="%d" tvg-id="%s" tvg-name="%s"%s%s group-title="%s",%s' % (
             ch["number"], ch["guide_id"], ch["name"],
             ' tvg-logo="%s"' % logo.group(1) if logo and logo.group(1) else "",
-            extra, grp.group(1) if grp else "Undefined", ch["name"]))
+            extra, section(ext, ch["guide_id"]), ch["name"]))
         out.extend(b[1:])
         xkept += 1
     open("xfinity_seattle.m3u", "w", encoding="utf-8").write("\n".join(out) + "\n")
