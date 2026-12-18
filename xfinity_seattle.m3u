@@ -77,7 +77,7 @@ http://23.237.104.106:8080/USA_VH1/index.m3u8
 http://23.237.104.106:8080/USA_MTV/index.m3u8
 #EXTINF:-1 tvg-chno="65" tvg-id="E!.Entertainment.Television.HD.us2" tvg-name="E!" tvg-logo="https://i.imgur.com/TWFDkap.png" group-title="Entertainment",E!
 http://23.237.104.106:8080/USA_E/index.m3u8
-#EXTINF:-1 tvg-chno="66" tvg-id="Bravo.HD.us2" tvg-name="Bravo" tvg-logo="https://i.imgur.com/JmTIRLF.png" group-title="Entertainment",Bravo
+#EXTINF:-1 tvg-chno="66" tvg-id="Bravo.HD.us2" tvg-name="Bravo" tvg-logo="https://i.imgur.com/JmTIRLF.png" group-title="Lifestyle & Docs",Bravo
 http://41.205.93.154/BRAVO/index.m3u8
 #EXTINF:-1 tvg-chno="68" tvg-id="" tvg-name="HGTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c5/HGTV_US_Logo_2015.svg/960px-HGTV_US_Logo_2015.svg.png" group-title="Lifestyle & Docs",HGTV
 http://tvsen7.aynascope.net/hgtv/index.m3u8
@@ -155,7 +155,7 @@ http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIyOTgiLCJjaGFpbiI6InIyIiwiZWdyZXNzSWQiOiIxOTVfNjNfMTlfMjUwXzEzMzkiLCJ0cyI6MTc5NjkzMzAxOTc3NH0
 #EXTINF:-1 tvg-chno="404" tvg-id="Big.Ten.Network.HD.us2" tvg-name="BTN" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png" group-title="Sports",BTN
 http://23.237.104.106:8080/USA_BTN/index.m3u8
-#EXTINF:-1 tvg-chno="405" tvg-id="SEC.Network.HD.us2" tvg-name="SEC Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/SEC_Network_logo.svg/960px-SEC_Network_logo.svg.png" group-title="Entertainment",SEC Network
+#EXTINF:-1 tvg-chno="405" tvg-id="SEC.Network.HD.us2" tvg-name="SEC Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b9/SEC_Network_logo.svg/960px-SEC_Network_logo.svg.png" group-title="Sports",SEC Network
 http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
 #EXTINF:-1 tvg-chno="406" tvg-id="Outdoor.Channel.HD.us2" tvg-name="Outdoor Channel" tvg-logo="https://i.imgur.com/Kh4MWaY.png" group-title="Lifestyle & Docs",Outdoor Channel
 http://23.237.104.106:8080/USA_OUTDOOR/index.m3u8
@@ -201,7 +201,7 @@ https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc2us/master.m3u8
 http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 #EXTINF:-1 tvg-chno="719" tvg-id="QVC3.us2" tvg-name="QVC3" tvg-logo="https://i.imgur.com/edswdOO.png" group-title="Lifestyle & Docs",QVC3
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc3us/master.m3u8
-#EXTINF:-1 tvg-chno="722" tvg-id="TUDN.us2" tvg-name="TUDN" tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="Entertainment",TUDN
+#EXTINF:-1 tvg-chno="722" tvg-id="TUDN.us2" tvg-name="TUDN" tvg-logo="https://i.imgur.com/oT5CAvd.png" group-title="Sports",TUDN
 https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
 #EXTINF:-1 tvg-chno="727" tvg-id="Galavision.Cable.Network.HD.(Pacific).us2" tvg-name="Galavision" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/Galavision_Logo_2024.svg/960px-Galavision_Logo_2024.svg.png" group-title="Entertainment",Galavision
 http://200.115.120.1:8000/play/ca128/index.m3u8
