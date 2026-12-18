@@ -1,0 +1,33 @@
+name: Build Windows app
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - "pc/**"
+      - ".github/workflows/pc.yml"
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Install
+        working-directory: pc
+        run: npm ci --no-audit --no-fund
+      - name: Build
+        working-directory: pc
+        env:
+          CSC_IDENTITY_AUTO_DISCOVERY: "false"
+        run: npx electron-builder --win portable --x64 --publish never
+      - name: Publish
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release view pc >/dev/null 2>&1 || gh release create pc --title "Monke TV for Windows" --notes "Download MonkeTV.exe and run it. Rebuilt automatically whenever the app changes."
+          gh release upload pc pc/dist/MonkeTV.exe --clobber

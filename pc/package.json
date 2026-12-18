@@ -1,0 +1,28 @@
+{
+  "name": "monketv",
+  "productName": "Monke TV",
+  "version": "1.0.0",
+  "description": "Monke TV for Windows",
+  "author": "joemamaa12",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win portable --x64 --publish never"
+  },
+  "dependencies": {
+    "hls.js": "^1.5.17",
+    "mpegts.js": "^1.7.3"
+  },
+  "devDependencies": {
+    "electron": "^33.2.1",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "app.monketv.pc",
+    "productName": "Monke TV",
+    "files": ["main.js", "preload.js", "index.html", "app.js", "style.css", "assets/**",
+              "node_modules/hls.js/dist/hls.min.js", "node_modules/mpegts.js/dist/mpegts.js"],
+    "win": { "icon": "assets/icon.ico", "target": [{ "target": "portable", "arch": ["x64"] }] },
+    "portable": { "artifactName": "MonkeTV.exe" }
+  }
+}

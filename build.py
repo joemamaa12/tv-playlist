@@ -16,7 +16,7 @@ EPG_SOURCES = [
 HEADER = '#EXTM3U x-tvg-url="%s" url-tvg="%s"' % (EPG, EPG)
 
 
-SECTIONS = ["Local TV", "News", "Sports", "Movies", "Entertainment", "Kids", "Lifestyle & Docs", "Faith"]
+SECTIONS = ["News", "Sports", "Movies", "Entertainment", "Kids", "Lifestyle & Docs", "Faith", "Local TV"]
 SECTION_OF = [  # first match wins
     ("Sports", {"Sports"}),
     ("News", {"News", "Weather", "Business"}),

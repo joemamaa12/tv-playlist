@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Monke TV</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<video id="video" autoplay playsinline></video>
+<div id="strip" class="hidden"></div>
+<div id="guide">
+  <header>
+    <img id="logo" src="assets/logo.png" alt="Monke TV">
+    <button id="sectionBtn" title="Sections (press Left at the current show)"><b>Guide</b> <span>/ <span id="sectionName">All channels</span></span></button>
+    <input id="search" type="search" placeholder="Search channels" spellcheck="false">
+    <div id="clock"></div>
+  </header>
+  <div id="ruler"></div>
+  <div id="rows"></div>
+  <div id="detail"></div>
+  <div id="hints">Enter Watch · Arrows Move · F Favorite · G Guide · F11 Full screen · +/- Volume</div>
+</div>
+<div id="drawer" class="hidden"><div id="drawerPanel"></div></div>
+<div id="toast" class="hidden"></div>
+<div id="splash"><img src="assets/splash.gif" alt=""></div>
+<script src="node_modules/hls.js/dist/hls.min.js"></script>
+<script src="node_modules/mpegts.js/dist/mpegts.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,3 +1,5 @@
 guide.xml.gz
 guide.xml.gz.tmp
 __pycache__/
+pc/node_modules/
+pc/dist/
