@@ -127,7 +127,7 @@ http://212.5.144.156:8080/natgeo/index.m3u8
 http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
 #EXTINF:-1 tvg-chno="275" tvg-id="FYI.Channel.HD.us2" tvg-name="fyi" tvg-logo="https://i.imgur.com/PggQk7F.png" group-title="Lifestyle & Docs",fyi
 https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NjUiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjIxN18xODFfOTVfMTMyXzEzMzkiLCJ0cyI6MTc5NjkzMzM0NTkwMH0
-#EXTINF:-1 tvg-chno="276" tvg-id="Vice.us2" tvg-name="VICE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Vice_TV_logo.svg/960px-Vice_TV_logo.svg.png" group-title="Entertainment",VICE
+#EXTINF:-1 tvg-chno="276" tvg-id="Vice.us2" tvg-name="VICE" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Vice_TV_logo.svg/960px-Vice_TV_logo.svg.png" group-title="Lifestyle & Docs",VICE
 http://23.237.104.106:8080/USA_VICETV/index.m3u8
 #EXTINF:-1 tvg-chno="327" tvg-id="CHARGE!.us2" tvg-name="Charge!" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/09/Charge!_network_logo.png/revision/latest/scale-to-width-down/512/" group-title="Movies",Charge!
 https://fast-channels.sinclairstoryline.com/CHARGE/index.m3u8
