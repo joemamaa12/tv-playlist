@@ -110,7 +110,7 @@ https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8
 #EXTINF:-1 tvg-id="plu-5ebc8688f3697d00072f7cf8" tvg-logo="https://i.imgur.com/VBKoLHk.png" group-title="Sports",Bellator MMA
 https://jmp2.uk/plu-5ebc8688f3697d00072f7cf8.m3u8
 #EXTINF:-1 tvg-id="Big.Ten.Network.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/3/39/Big_Ten_Network_Logo.svg/960px-Big_Ten_Network_Logo.svg.png" group-title="Sports",Big Ten Network
-http://23.237.104.106:8080/USA_BTN/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8
 #EXTINF:-1 tvg-id="Billiard.TV.us2" tvg-logo="https://i.imgur.com/BZijfKh.png" group-title="Sports",Billiard TV
 https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8
 #EXTINF:-1 tvg-id="CBS.Sports.Golazo.Network.us2" tvg-logo="https://i.imgur.com/eMjutHS.png" group-title="Sports",CBS Sports Golazo Network
@@ -374,9 +374,9 @@ http://168.228.44.241:9998/play/a0e1/index.m3u8
 #EXTINF:-1 tvg-id="Starz.(Pacific).us2" tvg-logo="https://i.imgur.com/N7oSm4d.png" group-title="Movies",Starz West
 http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
 #EXTINF:-1 tvg-id="Syfy.HD.us2" tvg-logo="https://i.imgur.com/4fMWhUE.png" group-title="Movies",SYFY
-http://23.237.104.106:8080/USA_SYFY/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/syfy/index.m3u8
 #EXTINF:-1 tvg-id="Turner.Classic.Movies.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/TCM_2021.svg/960px-TCM_2021.svg.png" group-title="Movies",TCM
-http://edge01.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
 #EXTINF:-1 tvg-id="plu-60f75178e7f8aa0007e9c259" tvg-logo="https://images.pluto.tv/channels/62e9145ec07f2a00070e68dc/colorLogoPNG.png" group-title="Movies",The Andy Griffith Show
 https://jmp2.uk/plu-60f75178e7f8aa0007e9c259.m3u8
 #EXTINF:-1 tvg-id="The.Archive.us2" tvg-logo="" group-title="Movies",The Archive
@@ -482,7 +482,7 @@ https://jmp2.uk/plu-5f15e32b297f96000768f928.m3u8
 #EXTINF:-1 tvg-id="plu-5f779951372da90007fd45e8" tvg-logo="https://i.imgur.com/bLjmQTU.png" group-title="Entertainment",Classica
 https://jmp2.uk/plu-5f779951372da90007fd45e8.m3u8
 #EXTINF:-1 tvg-id="CMT.HD.us2" tvg-logo="https://i.imgur.com/S7DOpdY.png" group-title="Entertainment",CMT
-http://23.237.104.106:8080/USA_CMT/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/cmt/index.m3u8
 #EXTINF:-1 tvg-id="plu-5f68f53eb1e5800007390bf8" tvg-logo="https://i.imgur.com/9ysjkkL.png" group-title="Entertainment",CMT Equal Play
 https://jmp2.uk/plu-5f68f53eb1e5800007390bf8.m3u8
 #EXTINF:-1 tvg-id="Comedy.Central.HD.us2" tvg-logo="https://images.pluto.tv/channels/64f8a408bd341e000818fcda/colorLogoPNG.png" group-title="Entertainment",Comedy Central
@@ -610,7 +610,7 @@ https://bdd9b4ef.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW
 #EXTINF:-1 tvg-id="plex.tv.ION.Plus.plex" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/ION_Plus_logo.svg/960px-ION_Plus_logo.svg.png" group-title="Entertainment",ION Plus
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8
 #EXTINF:-1 tvg-id="ION.Television.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Ion_logo.svg/960px-Ion_logo.svg.png" group-title="Entertainment",ION TV
-https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scripps_ion_1/vizio_us/latest/main/hls/playlist.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/ion_tv/index.m3u8
 #EXTINF:-1 tvg-id="plex.tv.Iron.Chef.plex" tvg-logo="https://i.imgur.com/rk7fMNe.png" group-title="Entertainment",Iron Chef
 https://jmp2.uk/plu-682b385876963fba9abf0f26.m3u8
 #EXTINF:-1 tvg-id="plu-609bfa51fbecc1000733152e" tvg-logo="https://i.imgur.com/SssCaj1.png" group-title="Entertainment",Jersey Shore
@@ -912,9 +912,9 @@ http://212.5.144.156:8080/cartoon/index.m3u8
 #EXTINF:-1 tvg-id="plu-65652f7fc0fc88000883537a" tvg-logo="https://i.imgur.com/2FlIQUO.png" group-title="Kids",Crunchyroll
 https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8
 #EXTINF:-1 tvg-id="Disney.Junior.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png" group-title="Kids",Disney Junior
-http://212.5.144.156/disneyjr/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8
 #EXTINF:-1 tvg-id="Disney.XD.HD.us2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png" group-title="Kids",Disney XD
-http://edge01.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
 #EXTINF:-1 tvg-id="plu-56171fafada51f8004c4b40f" tvg-logo="https://i.imgur.com/deeQqYZ.png" group-title="Kids",Forever Kids
 https://jmp2.uk/plu-56171fafada51f8004c4b40f.m3u8
 #EXTINF:-1 tvg-id="plex.tv.Hasbro.Legends.plex" tvg-logo="https://i.imgur.com/JDM9rEV.png" group-title="Kids",Hasbro Legends
