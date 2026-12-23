@@ -49,8 +49,9 @@ http://212.5.144.156:8080/cnn/index.m3u8
 http://23.237.104.106:8080/USA_HLN/index.m3u8
 #EXTINF:-1 tvg-chno="47" tvg-id="MS.NOW.HD.us2" tvg-name="MSNBC (MS NOW)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/MS_NOW_logo.svg/960px-MS_NOW_logo.svg.png" group-title="News",MSNBC (MS NOW)
 https://tvsen6.aynaott.com/msnbc/index.m3u8
-#EXTINF:-1 tvg-chno="48" tvg-id="Fox.News.Channel.HD.us2" tvg-name="FOX News Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png" group-title="News",FOX News Channel
-https://tvsen6.aynaott.com/foxnews/index.m3u8
+#EXTINF:-1 tvg-chno="48" tvg-id="Fox.News.Channel.HD.us2" tvg-name="FOX News Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/Fox_News_Channel_logo.svg/960px-Fox_News_Channel_logo.svg.png" http-referrer="https://usnewson.com" group-title="News",FOX News Channel
+#EXTVLCOPT:http-referrer=https://usnewson.com
+https://p14.usnlive.com/stream/foxnews.m3u8
 #EXTINF:-1 tvg-chno="49" tvg-id="truTV.HD.(Pacific).us2" tvg-name="truTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/TruTV_2014.svg/960px-TruTV_2014.svg.png" group-title="Entertainment",truTV
 https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvg-chno="50" tvg-id="plex.tv.Bloomberg.TV.plex" tvg-name="Bloomberg TV" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="News",Bloomberg TV
@@ -200,7 +201,7 @@ http://200.115.120.1:8000/play/ca128/index.m3u8
 #EXTINF:-1 tvg-chno="729" tvg-id="" tvg-name="UniMas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Logo_UniM%C3%A1s_2021.svg/960px-Logo_UniM%C3%A1s_2021.svg.png" group-title="Entertainment",UniMas
 http://168.228.44.241:9997/play/a09e/index.m3u8
 #EXTINF:-1 tvg-chno="747" tvg-id="TVE.us2" tvg-name="TVE Internacional" tvg-logo="https://i.ibb.co/RpKLCMvp/tve.png" group-title="Entertainment",TVE Internacional
-https://barinaslive1.boldmss.com/TVE/TVE.isml/index.m3u8
+http://116.121.59.72:9981/stream/channel/75f703b52ec2465e4ed2934b98f0f77a
 #EXTINF:-1 tvg-chno="772" tvg-id="EWTN.Español.us2" tvg-name="EWTN en Espanol" tvg-logo="https://play-lh.googleusercontent.com/3716tvZCgzpIt-X1giV8jKwCdC8zwOI4eMUfO_ETWzNX6eGKIi2RiUK9a_fr6BCzjw" group-title="Faith",EWTN en Espanol
 https://cdn3.wowza.com/1/TUI5dU5ucnUxdGFD/ZFlVeGRl/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-chno="788" tvg-id="" tvg-name="BabyFirst Americas - Spanish" tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Kids",BabyFirst Americas - Spanish
