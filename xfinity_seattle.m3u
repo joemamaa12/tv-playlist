@@ -1,12 +1,8 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/joemamaa12/tv-playlist/guide/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/joemamaa12/tv-playlist/guide/guide.xml.gz"
 #EXTINF:-1 tvg-chno="3" tvg-id="ION.Television.HD.us2" tvg-name="ION" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Ion_logo.svg/960px-Ion_logo.svg.png" group-title="Entertainment",ION
 https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scripps_ion_1/vizio_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-chno="4" tvg-id="ABC.National.Feed.us2" tvg-name="ABC" tvg-logo="https://i.imgur.com/pvXZ8DX.png" http-referrer="https://tvnow.st" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36 Edge/12.246" group-title="Entertainment",ABC
-#EXTVLCOPT:http-referrer=https://tvnow.st
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/81.0.4044.138 Safari/537.36 Edge/12.246
-https://cache0.wonvt.st/live/01qdodh1lghijw0ls22qa/master.m3u8
-#EXTINF:-1 tvg-chno="5" tvg-id="KING-DT.us_locals1" tvg-name="NBC" tvg-logo="https://i.imgur.com/nxY84W5.png" group-title="Local TV",NBC
-http://stream.cammonitorplus.net/1800/index.m3u8
+#EXTINF:-1 tvg-chno="4" tvg-id="ABC.National.Feed.us2" tvg-name="ABC" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="Entertainment",ABC
+http://23.237.104.27:8080/USA_ABC/index.m3u8
 #EXTINF:-1 tvg-chno="7" tvg-id="KIRO-DT.us_locals1" tvg-name="KIRO (CBS)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png" group-title="Local TV",KIRO (CBS)
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-kirobreaking-ono/playlist.m3u8
 #EXTINF:-1 tvg-chno="8" tvg-id="Discovery.Channel.HD.us2" tvg-name="Discovery" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Entertainment",Discovery
