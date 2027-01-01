@@ -1,9 +1,7 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/joemamaa12/tv-playlist/guide/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/joemamaa12/tv-playlist/guide/guide.xml.gz"
 #EXTINF:-1 tvg-chno="3" tvg-id="ION.Television.HD.us2" tvg-name="ION" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Ion_logo.svg/960px-Ion_logo.svg.png" group-title="Entertainment",ION
 https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scripps_ion_1/vizio_us/latest/main/hls/playlist.m3u8
-#EXTINF:-1 tvg-chno="4" tvg-id="ABC.National.Feed.us2" tvg-name="ABC" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="Entertainment",ABC
-http://23.237.104.27:8080/USA_ABC/index.m3u8
-#EXTINF:-1 tvg-chno="7" tvg-id="KIRO-DT.us_locals1" tvg-name="KIRO (CBS)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/CBS_logo_%282020%29.svg/960px-CBS_logo_%282020%29.svg.png" group-title="Local TV",KIRO (CBS)
+#EXTINF:-1 tvg-chno="7" tvg-id="KIRO-DT.us_locals1" tvg-name="KIRO (CBS)" tvg-logo="https://i.imgur.com/suvT0TN.png" group-title="Local TV",KIRO (CBS)
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-kirobreaking-ono/playlist.m3u8
 #EXTINF:-1 tvg-chno="8" tvg-id="Discovery.Channel.HD.us2" tvg-name="Discovery" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Entertainment",Discovery
 http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
@@ -50,7 +48,7 @@ https://p14.usnlive.com/stream/foxnews.m3u8
 https://turnerlive.warnermediacdn.com/hls/live/2023178/truwest/slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvg-chno="50" tvg-id="plex.tv.Bloomberg.TV.plex" tvg-name="Bloomberg TV" tvg-logo="https://i.imgur.com/OuogLHx.png" group-title="News",Bloomberg TV
 http://23.237.104.106:8080/USA_BLOOMBERG/index.m3u8
-#EXTINF:-1 tvg-chno="53" tvg-id="FX.HD.us2" tvg-name="FX" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/FX_International_logo.svg/960px-FX_International_logo.svg.png" group-title="Entertainment",FX
+#EXTINF:-1 tvg-chno="53" tvg-id="FX.HD.us2" tvg-name="FX" tvg-logo="https://cdn1.edgedatg.com/aws/v2/fxnow/Config/video/9093579/138c80c6dc73af87744353ee32f2fd18/284x160-Q75_138c80c6dc73af87744353ee32f2fd18.png" group-title="Entertainment",FX
 http://23.237.104.27:8080/USA_FX/index.m3u8
 #EXTINF:-1 tvg-chno="54" tvg-id="TNT.HD.(Pacific).us2" tvg-name="TNT" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="Entertainment",TNT
 https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
@@ -174,6 +172,8 @@ http://23.237.104.106:8080/USA_IFC/index.m3u8
 http://23.237.104.27:8080/USA_LMN/index.m3u8
 #EXTINF:-1 tvg-chno="532" tvg-id="Starz.(Pacific).us2" tvg-name="STARZ West" tvg-logo="https://i.imgur.com/N7oSm4d.png" group-title="Movies",STARZ West
 http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
+#EXTINF:-1 tvg-chno="550" tvg-id="HBO.East.us2" tvg-name="HBO East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" group-title="Movies",HBO East
+http://tvsen7.aynascope.net/hbo/index.m3u8
 #EXTINF:-1 tvg-chno="561" tvg-id="Cinemax.(Pacific).us2" tvg-name="CINEMAX West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" group-title="Movies",CINEMAX West
 http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
 #EXTINF:-1 tvg-chno="602" tvg-id="Fox.Deportes.HD.us2" tvg-name="FOX Deportes" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png" group-title="Sports",FOX Deportes
