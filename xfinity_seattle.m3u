@@ -1,6 +1,8 @@
 #EXTM3U x-tvg-url="https://raw.githubusercontent.com/joemamaa12/tv-playlist/guide/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/joemamaa12/tv-playlist/guide/guide.xml.gz"
 #EXTINF:-1 tvg-chno="3" tvg-id="ION.Television.HD.us2" tvg-name="ION" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Ion_logo.svg/960px-Ion_logo.svg.png" group-title="Entertainment",ION
 https://wurlewscripps.global.transmit.live/hls/68b9b0338cacd6fc468c222c/v1/scripps_ion_1/vizio_us/latest/main/hls/playlist.m3u8
+#EXTINF:-1 tvg-chno="4" tvg-id="ABC.National.Feed.us2" tvg-name="ABC" tvg-logo="https://i.imgur.com/pvXZ8DX.png" group-title="Entertainment",ABC
+http://23.237.104.27:8080/USA_ABC/index.m3u8
 #EXTINF:-1 tvg-chno="7" tvg-id="KIRO-DT.us_locals1" tvg-name="KIRO (CBS)" tvg-logo="https://i.imgur.com/suvT0TN.png" group-title="Local TV",KIRO (CBS)
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-kirobreaking-ono/playlist.m3u8
 #EXTINF:-1 tvg-chno="8" tvg-id="Discovery.Channel.HD.us2" tvg-name="Discovery" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/2019_Discovery_logo.svg/960px-2019_Discovery_logo.svg.png" group-title="Entertainment",Discovery
@@ -30,7 +32,7 @@ http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
 #EXTINF:-1 tvg-chno="37" tvg-id="History.HD.us2" tvg-name="History" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/History_%282021%29.svg/500px-History_%282021%29.svg.png" group-title="Lifestyle & Docs",History
 http://212.5.144.156:8080/history/index.m3u8
 #EXTINF:-1 tvg-chno="40" tvg-id="Nickelodeon.HD.us2" tvg-name="Nickelodeon" tvg-logo="https://i.imgur.com/E84jnP8.png" group-title="Kids",Nickelodeon
-http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
+https://sxcce.dpdns.org/live/31954.m3u8
 #EXTINF:-1 tvg-chno="42" tvg-id="Cartoon.Network.(Pacific).us2" tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Kids",Cartoon Network
 http://212.5.144.156:8080/cartoon/index.m3u8
 #EXTINF:-1 tvg-chno="43" tvg-id="Animal.Planet.HD.us2" tvg-name="Animal Planet" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/960px-2018_Animal_Planet_logo.svg.png" group-title="Lifestyle & Docs",Animal Planet
@@ -83,13 +85,13 @@ https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be
 #EXTINF:-1 tvg-chno="97" tvg-id="HSN2.us2" tvg-name="HSN2" tvg-logo="https://i.imgur.com/uXBPJHZ.png" group-title="Lifestyle & Docs",HSN2
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn2us/master.m3u8
 #EXTINF:-1 tvg-chno="120" tvg-id="Nick.Jr.HD.us2" tvg-name="Nick Jr." tvg-logo="https://i.imgur.com/KT4tdQs.png" group-title="Kids",Nick Jr.
-http://212.5.144.156:8080/nickjr/index.m3u8
+https://sxcce.dpdns.org/live/31950.m3u8
 #EXTINF:-1 tvg-chno="122" tvg-id="Disney.XD.HD.us2" tvg-name="Disney XD" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/2015_Disney_XD_logo.svg/960px-2015_Disney_XD_logo.svg.png" group-title="Kids",Disney XD
-http://85.237.89.70:9590/uk-s/Disney-XD/index.m3u8
+https://sxcce.dpdns.org/live/31960.m3u8
 #EXTINF:-1 tvg-chno="123" tvg-id="Disney.Junior.HD.us2" tvg-name="Disney Junior" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e3/2024_Disney_Jr._Logo.svg/960px-2024_Disney_Jr._Logo.svg.png" group-title="Kids",Disney Junior
 http://85.237.89.70:9590/uk-s/Disney-Junior-HD/index.m3u8
 #EXTINF:-1 tvg-chno="124" tvg-id="BabyFirst.TV.us2" tvg-name="BabyFirst" tvg-logo="https://i.imgur.com/WxLHBwu.png" group-title="Kids",BabyFirst
-https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
+https://sxcce.dpdns.org/live/31952.m3u8
 #EXTINF:-1 tvg-chno="126" tvg-id="Nicktoons.us2" tvg-name="Nicktoons" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Nicktoons_Logo_2023.svg/960px-Nicktoons_Logo_2023.svg.png" group-title="Kids",Nicktoons
 http://41.205.93.154/NICKTOONS/index.m3u8
 #EXTINF:-1 tvg-chno="130" tvg-id="Fox.Business.HD.us2" tvg-name="FOX Business Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Fox_Business.svg/960px-Fox_Business.svg.png" group-title="News",FOX Business Network
